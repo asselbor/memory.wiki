@@ -1,5 +1,6 @@
-Memory is a ROS package allowing one user to play a memory game (link github application) the interaction with 2 NAO robots.
+Memory is a ROS package allowing to play a memory game (link github application) against 2 NAO humanoid robots.
 
+## Dependencies:
 To install it, you also need these dependencies:
 ### -animations:
  https://github.com/asselbor/animations
@@ -12,6 +13,8 @@ library allowing to extract features of the user face and in particular the posi
 Library allowing to record the game (audio & sound)
 
 note: comment the lines assigned to these optional packages in the launch/memory_launch.launch if you don't want to use them.
+
+## Parameters:
 
 to Launch it:
 roslaunch memory memory_launch.launch identity:="name of the user"

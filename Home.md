@@ -18,5 +18,6 @@ note: comment the lines assigned to these optional packages in the launch/memory
 parkinson_scale: [0, 3], 0 robot not moving at all, 3 insensitivity or idle movements very high
 game_number: [0, 3], for each number different cards can be returned
 
+## Launch:
 to Launch it:
 roslaunch memory memory_launch.launch identity:="name of the user"

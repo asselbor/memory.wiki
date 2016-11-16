@@ -15,6 +15,8 @@ Library allowing to record the game (audio & sound)
 note: comment the lines assigned to these optional packages in the launch/memory_launch.launch if you don't want to use them.
 
 ## Parameters:
+parkinson_scale: [0, 3], 0 robot not moving at all, 3 insensitivity or idle movements very high
+game_number: [0, 3], for each number different cards can be returned
 
 to Launch it:
 roslaunch memory memory_launch.launch identity:="name of the user"
